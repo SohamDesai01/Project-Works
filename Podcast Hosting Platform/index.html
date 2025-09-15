@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Podcast Hub</title>
+    <link rel="shortcut icon" href="images/mic3.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<!-- onload event -->
+<body onload="welcome()">
+    <div id="main" >  
+        <div id="nav1">
+            <img src="images/mic2.png" alt="Icon">
+            <h1>The Podcast Hub</h1>
+            <button onclick="openForm()">Log In</button>
+        </div>
+        <div id="nav2">
+            <a href="index.html" onmouseover="colorChange(this)" onmouseout="colorBack(this)"><h3>Home</h3></a>
+            <a href="allpodcast.html" onmouseover="colorChange(this)" onmouseout="colorBack(this)"><h3>Podcasts</h3></a>
+            <a href="artists.html" onmouseover="colorChange(this)" onmouseout="colorBack(this)"><h3>Artists</h3></a>
+            <a href="history.html" onmouseover="colorChange(this)" onmouseout="colorBack(this)"><h3>History</h3></a>
+        </div>
+        <div id="home">
+            <div id="latestpodcast" onload="slideimg()">
+                <h2>Latest Released </h2>
+                <!-- onclick event -->
+                <button id="prevButton" onclick="prev()"><</button>
+                <!-- onfocus and onblur event -->
+                <video id="podcastVideo" src="podcasts/podcastclip1.mp4" tabindex="0" onfocus="vidZoomIn(this)" onblur="vidZoomOut(this)" autoplay loop muted></video>
+                <!-- onclick event -->
+                <button id="nextButton" onclick="next()">></button>
+            </div>
+            <br>
+            <br>
+            <hr>
+            <br>
+            <div id="mostListened">
+                <h2>Most Listened :</h2>
+                <br>
+                <div id="podcast2">
+                    <!-- onmouseover and onmouseout event -->
+                    <img src="images/podcast2.jpg" alt="PODCAST1" onmouseover="zoomIn(this)" onmouseout="zoomOut(this)">
+                    <div id="part2">
+                        <h3>Krishna - Birth, Life, Love, Death & Tantra | Vinay Varanasi | TRS</h3>
+                        <p>In this special episode of The Ranveer Show, we celebrate Krishna Janmashtami by welcoming Vinay Varanasi, a Bengaluru-based storyteller and artist deeply rooted in Sanatan Dharma, spirituality, and Indian culture. Today, we delve into the fascinating life of Sri Krishna, revered as the sustainer of the universe.</p>
+                        <audio src="podcasts/podcast2.mp3" controls ></audio>
+                    </div>
+                </div>
+                <div id="podcast4">
+                    <!-- onmouseover and onmouseout event -->
+                    <img src="images/podcast4.jpg" alt="PODCAST2" onmouseover="zoomIn(this)" onmouseout="zoomOut(this)">
+                    <div id="part2">
+                        <h3>Aghori Babas, Shiva Bhakti, Yoga Aur Sadhnas 💀 ft. Mayur Kalbag | The Ranveer Show </h3>
+                        <p>The Ranveer Show हिंदी के 57th Episode में आप सभी का स्वागत है. आज के Podcast में हमारे साथ जुड़ चुके हैं Mayur Kalbag जो International Transformational Trainer, Leadership Coach होने के साथ-साथ 'Adventures Of POORNA' और 'Aghori An Untold Story' जैसे Amazing Books के Author भी हैं।</p>
+                        <audio src="podcasts/podcast4.mp3" controls ></audio>
+                    </div>
+                </div>
+            </div>
+        
+            <!-- <div id="podcast3">
+                <img src="images/podcast3.jpg" alt="PODCAST1">
+                <h3>Dr. Velumani On Building ₹5000 Crore Business, Poverty, Risk & Success | FO174 | Raj Shamani</h3>
+                <p>In today's episode of Figuring Out, we have Dr. Velumani Arokiaswamy in Conversation with Raj Shamani. He is the founder of Thyrocare, India's leading clinical laboratory. It has 7000+ centers all over India. But this conversation is not just about Thyrocare but about a person who was born poor but ended up building a billion-dollar company and exited it with a 5000 crore cheque.</p>
+                <audio src="podcasts/podcast3.mp3" controls ></audio>
+            </div> -->
+            <!-- <div id="podcast1">
+                <img src="images/podcast1.jpg" alt="PODCAST1">
+                <h3>POWERFUL Female Saadhu - Ganesha Tantra, Reiki Healing & Ancient Vedas | Maa Gyaan Suveera | TRS</h3>
+                <p>Welcome to the self-discovering episode of The Ranveer Show where spiritual guide Maa Gyaan Suveera shares her profound insights on self-realization, spiritual practices, and divine consciousness. Based in Rishikesh, Maa Gyaan discusses her journey, the power of mantra chanting, and the role of Guru Tattva in overcoming life's challenges. </p>
+                <audio src="podcasts/podcast1.mp3" controls ></audio>
+            </div> -->
+
+            <br>
+            <footer>
+                <p>&copy; 2024 The Podcast Hub. All rights reserved.</p>
+            </footer>            
+        </div>
+    </div>
+    
+    
+</body>
+</html>

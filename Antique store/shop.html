@@ -1,0 +1,105 @@
+<html>
+<head>
+    <title>Shop - Vintage Accessory Shop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <h1>Velvet & Vinyl</h1>
+            </div>
+            <nav>
+                <ul id="menu">
+                    <li><a href="index.html">  Home</a></li>
+                    <li><a href="aboutus.html">  About</a></li>
+                    <li><a href="shop.html"> Shop</a></li>
+                    <li><a href="contact.html">  Contact</a></li>
+                    <li><a href="cart.html">  Cart</a></li>
+                </ul>
+                
+                </a>
+            </nav>
+        </div>
+    </header>
+    <script>
+    function addToCart(name, price, image) {
+        const cartItem = {
+            name: name,
+            price: price,
+            image: image
+        };
+        let cart = localStorage.getItem('cart');
+        cart = cart ? JSON.parse(cart) : [];
+
+        cart.push(cartItem);
+
+         
+        localStorage.setItem('cart', JSON.stringify(cart));
+
+         
+        alert(`${name} has been added to your cart!`);
+    }
+</script>
+
+  <section>
+        <h1>Shop Our Collection</h1>
+        <div class="product">
+            <img src="ring.jpg" alt="Vintage Ring">
+            <h3>Vintage Ring</h3>
+            <p>$50</p>
+            <button onclick="addToCart('Vintage Ring', 50, 'ring.jpg')">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="ring2.jpg" alt="Vintage Necklace">
+            <h3>Vintage Necklace</h3>
+            <p>$80</p>
+            <button onclick="addToCart('Vintage Ring', 80, 'ring2.jpg')">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="ring4.jpg" alt="Vintage Necklace">
+            <h3>Vintage Necklace</h3>
+            <p>$80</p>
+            <button onclick="addToCart('Vintage Ring', 80, 'ring4.jpg')">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="ring33.jpg" alt="Vintage Necklace">
+            <h3>Vintage Necklace</h3>
+            <p>$80</p>
+            <button onclick="addToCart('Vintage Ring', 80, 'ring33.jpg')">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="nk.jpg" alt="Vintage Ring">
+            <h3>Vintage Ring</h3>
+            <p>$50</p>
+            <button onclick="addToCart('Vintage Necklace', 50, 'nk.jpg')">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="nk1.jpg" alt="Vintage Necklace">
+            <h3>Vintage Necklace</h3>
+            <p>$80</p>
+            <button onclick="addToCart('Vintage Necklace', 80, 'nk1.jpg')">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="nk3.jpg" alt="Vintage Necklace">
+            <h3>Vintage Necklace</h3>
+            <p>$80</p>
+            <button onclick="addToCart('Vintage Necklace', 80, 'nk3.jpg')">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="nk2.jpg" alt="Vintage Necklace">
+            <h3>Vintage Necklace</h3>
+            <p>$80</p>
+            <button onclick="addToCart('Vintage Necklace', 80, 'nk2.jpg')">Add to Cart</button>
+        </div>
+    </section>
+ 
+
+
+
+    <footer>
+        <p>© 2024 Vintage Accessory Shop</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

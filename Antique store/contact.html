@@ -1,0 +1,96 @@
+<html>
+<head>
+    <title>Contact Us - Vintage Accessory Shop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>         
+    </div>
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <h1>Velvet & Vinyl</h1>
+            </div>
+            <nav>
+                <ul id="menu">
+                    <li><a href="index.html">  Home</a></li>
+                    <li><a href="aboutus.html">  About</a></li>
+                    <li><a href="shop.html"> Shop</a></li>
+                    <li><a href="contact.html">  Contact</a></li>
+                    <li><a href="cart.html">  Cart</a></li>
+                </ul>
+                
+                </a>
+            </nav>
+        </div>
+    </header>
+    <div class="banner">
+      <img src="bglogin.jpg" alt="Limited Offer Banner">
+      <div class="banner-text">
+    <div>
+  <h2>Contact Us</h2>
+  <form id="contactForm">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" placeholder="Your Name" required><br>
+    <div id="nameError"></div><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" placeholder="Your Email" required><br>
+    <div id="emailError"></div><br>
+
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" placeholder="Your Message" required></textarea><br>
+    <div id="messageError"></div><br>
+
+    <button type="submit">Send Message</button>
+  </form>
+</div>
+
+<script>
+  const form = document.getElementById('contactForm');
+
+  form.addEventListener('submit', function(event) {
+    event.preventDefault(); 
+
+    if (validateForm()) {
+      console.log('Form submitted successfully!');
+      console.log('Name:', document.getElementById('name').value);
+      console.log('Email:', document.getElementById('email').value);
+      console.log('Message:', document.getElementById('message').value);
+      form.reset(); 
+    }
+  });
+
+  function validateForm() {
+    let isValid = true;
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const message = document.getElementById('message').value;
+    const nameRegex = /^[a-zA-Z\s]+$/;
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!nameRegex.test(name)) {
+      document.getElementById('nameError').textContent = 'Please enter a valid name.';
+      isValid = false;
+    } else {
+      document.getElementById('nameError').textContent = '';
+    }
+
+    if (!emailRegex.test(email)) {
+      document.getElementById('emailError').textContent = 'Please enter a valid email address.';
+      isValid = false;
+    } else {
+      document.getElementById('emailError').textContent = '';
+    }
+
+    if (message.trim() === '') {
+      document.getElementById('messageError').textContent = 'Please enter your message.';
+      isValid = false;
+    } else {
+      document.getElementById('messageError').textContent = '';
+    }
+
+    return isValid;
+  }
+</script>
+</body>
+</html>

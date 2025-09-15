@@ -1,0 +1,11 @@
+Validations - conditions kahi tari
+array
+funtions 
+rollover
+forms 
+events
+coookies
+
+prompt
+see, mf i want you to create a slider in my website of onlien book store,, in that in the featured book div, there are total of 8 books but when displaying on the home page i want you to show only 4 books, the remaining 4 should be hidden. These next 4 images of books will be next in that slider. there will be 2 buttons next and previous arrow buttons on left and right side of the images of books. when cliked on next arrow the next 4 images of books hidden should be displayed and the previous 4 shall go on left side. i am giving you my code so make changes in that. i am already too fustrated regarding this so dont make any fucking changes to the basic styling. the featured and best sellers tab should be in the center just as it is okay. the buttons will be on both side without disturbing anything. Use onclick events and functions of js dont use any other fucking event listeners or anything unncessary. dunno why but when i give many images its just going below instead of showing the scroll bar below. make use of scroll bar or the circular thing at the bottom of featured books images or anything idc, i just want you to make that fucking slider properly
+
